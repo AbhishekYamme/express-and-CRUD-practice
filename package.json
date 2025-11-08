@@ -1,0 +1,24 @@
+{
+  "name": "express_tuts",
+  "version": "1.0.0",
+  "description": "hands on exprience with express",
+  "keywords": [
+    "express",
+    "node",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "abhishek yamme",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
